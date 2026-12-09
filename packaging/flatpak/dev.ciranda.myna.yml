@@ -1,0 +1,74 @@
+id: dev.ciranda.myna
+runtime: org.gnome.Platform
+runtime-version: '51'
+sdk: org.gnome.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.golang
+  - org.freedesktop.Sdk.Extension.node24
+command: myna
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  # WebKitGTK draws the window with the GPU
+  - --device=dri
+  # the platforms' APIs, the logins' loopback listener on 127.0.0.1 and the peer-to-peer sync over UDP
+  - --share=network
+  # the recovery words, keys and logins, in the Secret Service keyring (go-keyring)
+  - --talk-name=org.freedesktop.secrets
+  - --talk-name=org.freedesktop.Notifications
+  # the tray icon (StatusNotifierItem); Wails names it after its pid, 2 in the sandbox
+  - --talk-name=org.kde.StatusNotifierWatcher
+  - --own-name=org.kde.StatusNotifierItem-2-1
+  # files an agent passes by path to myna or its MCP server; the window's pickers and drops go through the portals
+  - --filesystem=xdg-videos:ro
+  - --filesystem=xdg-pictures:ro
+modules:
+  # the Wails command that writes the window's TypeScript bindings; only used to build
+  - name: wails3
+    buildsystem: simple
+    build-options:
+      append-path: /usr/lib/sdk/golang/bin
+      env:
+        GOTOOLCHAIN: local
+        GOFLAGS: -mod=vendor
+        XDG_CACHE_HOME: /run/build/wails3/cache
+    build-commands:
+      - go build -trimpath -o ${FLATPAK_DEST}/bin/wails3 ./cmd/wails3
+    cleanup:
+      - '*'
+    sources:
+      - generated/wails3/sources.json
+
+  - name: myna
+    buildsystem: simple
+    build-options:
+      append-path: /usr/lib/sdk/golang/bin:/usr/lib/sdk/node24/bin
+      env:
+        GOTOOLCHAIN: local
+        GOFLAGS: -mod=vendor
+        XDG_CACHE_HOME: /run/build/myna/flatpak-node/cache
+        npm_config_cache: /run/build/myna/flatpak-node/npm-cache
+        npm_config_offline: 'true'
+    # the steps and flags of `wails3 task linux:build` (build/Taskfile.yml, build/linux/Taskfile.yml) without its
+    # go mod tidy and npm install, which need the network
+    build-commands:
+      - npm ci --prefix frontend
+      - wails3 generate bindings -f '-tags production' -clean=true -ts -i
+      - PRODUCTION=true npm run build --prefix frontend
+      - go build -tags production -trimpath -buildvcs=false -ldflags="-w -s" -o ${FLATPAK_DEST}/bin/myna
+      - install -Dm644 build/linux/myna.desktop ${FLATPAK_DEST}/share/applications/${FLATPAK_ID}.desktop
+      - desktop-file-edit --set-icon=${FLATPAK_ID} ${FLATPAK_DEST}/share/applications/${FLATPAK_ID}.desktop
+      - |
+        for size in 16 22 24 32 48 64 128 256 512; do
+          install -Dm644 build/linux/icons/hicolor/${size}x${size}/apps/myna.png ${FLATPAK_DEST}/share/icons/hicolor/${size}x${size}/apps/${FLATPAK_ID}.png
+        done
+      - install -Dm644 build/linux/icons/hicolor/scalable/apps/myna.svg ${FLATPAK_DEST}/share/icons/hicolor/scalable/apps/${FLATPAK_ID}.svg
+      - install -Dm644 build/linux/${FLATPAK_ID}.metainfo.xml -t ${FLATPAK_DEST}/share/metainfo
+      - install -Dm644 LICENSE -t ${FLATPAK_DEST}/share/licenses/${FLATPAK_ID}
+    sources:
+      - type: git
+        url: https://github.com/ciranda-dev/myna.git
+        tag: v0.1.0
+      - generated/myna/sources.json
+      - generated/node-sources.json

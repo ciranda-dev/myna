@@ -1,0 +1,8 @@
+// Cloudflare Workers: pkg.ciranda.dev, the APT and RPM repository repo.sh writes, served as static assets with no
+// Worker script (see "Publish a release" in packaging/README.md). The custom domain is attached on the first deploy,
+// which also creates its DNS record in the ciranda.dev zone.
+{
+  "name": "myna-pkg",
+  "compatibility_date": "2026-11-12",
+  "routes": [{ "pattern": "pkg.ciranda.dev", "custom_domain": true }]
+}

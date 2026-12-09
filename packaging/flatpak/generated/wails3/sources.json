@@ -1,0 +1,1028 @@
+[
+  {
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/wailsapp/wails/v3/@v/v3.1.0.zip",
+    "sha256": "1b2217b78cc2288fe0feb0269857e27ba85599caee0bddd205ec33a51f492707",
+    "strip-components": 4
+  },
+  {
+    "dest": "vendor",
+    "path": "generated/wails3/modules.txt",
+    "type": "file"
+  },
+  {
+    "dest": "vendor/git.sr.ht/~jackmordaunt/go-toast/v2",
+    "sha256": "9bb5ce85169e70d3fd58934f471c41ec8d63968e241050fb59a96035f065245f",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/git.sr.ht/~jackmordaunt/go-toast/v2/@v/v2.0.3.zip"
+  },
+  {
+    "dest": "vendor/github.com/atterpac/refresh",
+    "sha256": "50db0b06fee1400b61f7a4414771201c8403b3b4868d195ada44581ad4e99de6",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/atterpac/refresh/@v/v1.1.4.zip"
+  },
+  {
+    "dest": "vendor/github.com/charmbracelet/bubbletea",
+    "sha256": "8afc524c11d18878b0ac3426fd3318fdf05ad576e65883c597996296c1b27117",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/charmbracelet/bubbletea/@v/v1.3.10.zip"
+  },
+  {
+    "dest": "vendor/github.com/charmbracelet/glamour",
+    "sha256": "980606e099a3f49bcbf2521f054e5205fdcd08db499975cdc374c5d0f14c79b8",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/charmbracelet/glamour/@v/v0.10.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/charmbracelet/huh",
+    "sha256": "42cfcc0ff763c40af889bb87742e0602b0ed59e011f4f0c02d514c53296a30c7",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/charmbracelet/huh/@v/v0.8.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/coder/websocket",
+    "sha256": "b729277821461eb21a816c16e29a02029dd6abbb1a43b526c1e0a6b794942de0",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/coder/websocket/@v/v1.8.14.zip"
+  },
+  {
+    "dest": "vendor/github.com/danieljoos/wincred",
+    "sha256": "a24ece3a299344e6c6cb45da1b5c147e6b14d074a8cfedd7d66488a63ca9dbd5",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/danieljoos/wincred/@v/v1.2.3.zip"
+  },
+  {
+    "dest": "vendor/github.com/ebitengine/purego",
+    "sha256": "f314003767757fd3c150029496aedbae2592b2d85b0e76db0f907f77f0170f26",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/ebitengine/purego/@v/v0.11.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/go-ole/go-ole",
+    "sha256": "bbf5b3bfa227a5daa06eb16ecdecccc0b20e08749bf103afb523fd72764e727a",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/go-ole/go-ole/@v/v1.3.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/godbus/dbus/v5",
+    "sha256": "5c6f37c725a481fb0f1e7866ae273429525d8cc6a6cace87da28e53370f5596a",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/godbus/dbus/v5/@v/v5.2.2.zip"
+  },
+  {
+    "dest": "vendor/github.com/goreleaser/nfpm/v2",
+    "sha256": "db560214e063e909418b2e3764b4bc211b00cc83f312f33e891271d414afb1ef",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/goreleaser/nfpm/v2/@v/v2.44.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/leaanthony/clir",
+    "sha256": "e2b1bd7c3b603a5db206e2c9880def01369a6f8acbfd92dbed63a66a70a33572",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/leaanthony/clir/@v/v1.7.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/leaanthony/dmg",
+    "sha256": "8e3836f665e4ff4c7c5180833b3299d8d7a32b2cdc3567efb4dbf347f539a576",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/leaanthony/dmg/@v/v0.0.0-20260731074841-5c28840cf819.zip"
+  },
+  {
+    "dest": "vendor/github.com/modelcontextprotocol/go-sdk",
+    "sha256": "42d2f3dd1c889e7591675c83eae6ccb29a4a3ae9560dd5767869467bbb03ca85",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/modelcontextprotocol/go-sdk/@v/v1.6.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/pterm/pterm",
+    "sha256": "6d93de33a8b30130ba9485678c54844f2b162f5a39fa4cf521e49819dce1c81b",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/pterm/pterm/@v/v0.12.82.zip"
+  },
+  {
+    "dest": "vendor/github.com/stretchr/testify",
+    "sha256": "b7325b561ead5304b72b9f32aebc871ff49b3823667d530a49fd6c8f3adfc96e",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.11.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/tc-hib/winres",
+    "sha256": "35600c4b550042399a4d3b932ef6689a466e730ba7dc6f858baf1e7d5c0601e1",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/tc-hib/winres/@v/v0.3.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/wailsapp/task/v3",
+    "sha256": "107c99d593510a5982c4fc3626a06bd0d4ae2b4c31b2392941735a5956217387",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/wailsapp/task/v3/@v/v3.40.1-patched3.zip"
+  },
+  {
+    "dest": "vendor/golang.org/x/sys",
+    "sha256": "3a47e06431ba1e24d5b2aca3a7ce31fd13faff34df3e5d8e63f105ff9d0c1786",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/golang.org/x/sys/@v/v0.48.0.zip"
+  },
+  {
+    "dest": "vendor/golang.org/x/term",
+    "sha256": "9147fdd982f1aed1392183d5b48055f4f74c85d496604766c7f0b1d3bbd61c7c",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/golang.org/x/term/@v/v0.46.0.zip"
+  },
+  {
+    "dest": "vendor/golang.org/x/tools",
+    "sha256": "babd2d5a0ccf4eac49b6c9785be2b9e39b261097ad8b8a6b92578b9f248703d5",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/golang.org/x/tools/@v/v0.49.0.zip"
+  },
+  {
+    "dest": "vendor/gopkg.in/yaml.v3",
+    "sha256": "aab8fbc4e6300ea08e6afe1caea18a21c90c79f489f52c53e2f20431f1a9a015",
+    "strip-components": 2,
+    "type": "archive",
+    "url": "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.1.zip"
+  },
+  {
+    "dest": "vendor/modernc.org/sqlite",
+    "sha256": "ee63514b5414918daa31cfc8308649e83249ba1f8c0804f704dccd2ff06bee56",
+    "strip-components": 2,
+    "type": "archive",
+    "url": "https://proxy.golang.org/modernc.org/sqlite/@v/v1.44.3.zip"
+  },
+  {
+    "dest": "vendor/github.com/BurntSushi/toml",
+    "sha256": "01f03d6c3f4bfee108bda3202407b54ac0c295b8302a1315512f12ac05011fd8",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/!burnt!sushi/toml/@v/v1.6.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/go-git/go-billy/v5",
+    "sha256": "36f9638d2f60c2ef960881b5908cb17b215da8fff8a7c267b4b1200a3561fc60",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/go-git/go-billy/v5/@v/v5.9.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/go-git/go-git/v5",
+    "sha256": "8912b30dd8f38491ea74ab818cacc50b0083fafb4c5c896b2824e36090dab133",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/go-git/go-git/v5/@v/v5.19.2.zip"
+  },
+  {
+    "dest": "vendor/al.essio.dev/pkg/shellescape",
+    "sha256": "9bd1a52897da18bc38686340bda65cbbb628588214e9b3a5bd464adb3e6e2295",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/al.essio.dev/pkg/shellescape/@v/v1.5.1.zip"
+  },
+  {
+    "dest": "vendor/atomicgo.dev/schedule",
+    "sha256": "2536385b784060a12ebe6c8a50d1196952fab4dca17142d55c2e4a3acbe0f675",
+    "strip-components": 2,
+    "type": "archive",
+    "url": "https://proxy.golang.org/atomicgo.dev/schedule/@v/v0.1.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/atotto/clipboard",
+    "sha256": "d67b2c36c662751309fd2ec351df3651584bea840bd27be9a90702c3a238b43f",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/atotto/clipboard/@v/v0.1.4.zip"
+  },
+  {
+    "dest": "vendor/github.com/catppuccin/go",
+    "sha256": "e3be1459f9d1e63d003c19bcd310ec35027f5596ce87a1836ac4f72e4133dcf4",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/catppuccin/go/@v/v0.3.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/charmbracelet/bubbles",
+    "sha256": "12e45142918ce1590b9ce60c2b8469a4ef42515cb9006406f0c71d6cb998a391",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/charmbracelet/bubbles/@v/v0.21.1-0.20250623103423-23b8fd6302d7.zip"
+  },
+  {
+    "dest": "vendor/github.com/charmbracelet/colorprofile",
+    "sha256": "219482077b32622e55409872d9b5d06958b7f0c1f902fcfec87a87da88cf9892",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/charmbracelet/colorprofile/@v/v0.4.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/charmbracelet/x/cellbuf",
+    "sha256": "11434c2654dec7f9e69834b4adc0f7c984a402ac1a7eb552376f5b902b869f72",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/charmbracelet/x/cellbuf/@v/v0.0.14.zip"
+  },
+  {
+    "dest": "vendor/github.com/charmbracelet/x/exp/slice",
+    "sha256": "af72294822752d31ad099b795ed5291dfb390ae04ab5aedcd8894221e4be2ac6",
+    "strip-components": 5,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/charmbracelet/x/exp/slice/@v/v0.0.0-20260122224438-b01af16209d9.zip"
+  },
+  {
+    "dest": "vendor/github.com/charmbracelet/x/exp/strings",
+    "sha256": "3e344ca3e207c95b829646f92e93d6239c00973e71b3b9c1916e322166823865",
+    "strip-components": 5,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/charmbracelet/x/exp/strings/@v/v0.0.0-20260122224438-b01af16209d9.zip"
+  },
+  {
+    "dest": "vendor/github.com/charmbracelet/x/term",
+    "sha256": "0452a430f7e6882393f81ba19a70a63709960acb9743e1199a7b04d908e6b506",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/charmbracelet/x/term/@v/v0.2.2.zip"
+  },
+  {
+    "dest": "vendor/github.com/clipperhouse/displaywidth",
+    "sha256": "c1b0889244362bf7dc01e20fa3465cc9fd5fe2d56b769875f023b333cb7053c1",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/clipperhouse/displaywidth/@v/v0.7.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/clipperhouse/stringish",
+    "sha256": "b64486091fd9c743a51a025c0c171b0d6f43e5a8fbba799e6d3029f79315621f",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/clipperhouse/stringish/@v/v0.1.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/clipperhouse/uax29/v2",
+    "sha256": "e362eae46ce1abea3195d4aec481d53cceea8d02d11531d584182a614549732a",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/clipperhouse/uax29/v2/@v/v2.4.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/erikgeiser/coninput",
+    "sha256": "bd7f9a62374dc4d111863491729763a0eafcdc440d4a6ebead61d3af4a2c3f2f",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/erikgeiser/coninput/@v/v0.0.0-20211004153227-1c3628e74d0f.zip"
+  },
+  {
+    "dest": "vendor/github.com/fsnotify/fsnotify",
+    "sha256": "94e64824b23591b7aa504e3321d5ec3f57de88f4d49882eaefbbf6820dab746e",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/fsnotify/fsnotify/@v/v1.9.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/google/jsonschema-go",
+    "sha256": "9359ac98ff69ed2f3c51e3b2c9e3ab4cc16ca7d54dfe310fa5d258bd5decdfb5",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/google/jsonschema-go/@v/v0.4.3.zip"
+  },
+  {
+    "dest": "vendor/github.com/google/shlex",
+    "sha256": "1bf70bdb4c889b47b1976370832da79060c36cad282f278f279603200623775c",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/google/shlex/@v/v0.0.0-20191202100458-e7afc7fbc510.zip"
+  },
+  {
+    "dest": "vendor/github.com/google/uuid",
+    "sha256": "d0f02f377217f42702e259684e06441edbf5140dddcc34ba9bea56038b38a6ed",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/google/uuid/@v/v1.6.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/lmittmann/tint",
+    "sha256": "8ba208c51aff5a675bf05e0ad3cdce4ce2a780f1873d1ad13c8d20f5b53b5f49",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/lmittmann/tint/@v/v1.1.3.zip"
+  },
+  {
+    "dest": "vendor/github.com/mattn/go-colorable",
+    "sha256": "5e0e7925a070bb5bd11b4097e1a7b608167f0217ee83901b44c135f6e5e85c78",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/mattn/go-colorable/@v/v0.1.14.zip"
+  },
+  {
+    "dest": "vendor/github.com/mattn/go-isatty",
+    "sha256": "f2d5f89ca451577e17464b9bb596dc0d0ecececb5eaa63622c41b57cd0b7b8cc",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/mattn/go-isatty/@v/v0.0.20.zip"
+  },
+  {
+    "dest": "vendor/github.com/mattn/go-localereader",
+    "sha256": "aa67306797b071ce93188fe2834f63ffd7963faf623d49229d891ef52e595b35",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/mattn/go-localereader/@v/v0.0.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/muesli/ansi",
+    "sha256": "59c0d420908d51df3c701510337fbe42bfb4d48fcc5f490b5eb2f36fc25f91b9",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/muesli/ansi/@v/v0.0.0-20230316100256-276c6243b2f6.zip"
+  },
+  {
+    "dest": "vendor/github.com/ncruces/go-strftime",
+    "sha256": "c1a7e718dbf5f779e9fc98b7354ed4d98de2949b83b65837c429b4b2c8c27686",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/ncruces/go-strftime/@v/v1.0.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/pmezard/go-difflib",
+    "sha256": "de04cecc1a4b8d53e4357051026794bcbc54f2e6a260cfac508ce69d5d6457a0",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/segmentio/asm",
+    "sha256": "1911909b67b0f86c04fb895434c4072602d7b7523350ab45cb1549425b3a3b1b",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/segmentio/asm/@v/v1.1.3.zip"
+  },
+  {
+    "dest": "vendor/github.com/segmentio/encoding",
+    "sha256": "2189639875fe1153571445dc9b5dcaf221554143fe6701426fba69aa77780681",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/segmentio/encoding/@v/v0.5.4.zip"
+  },
+  {
+    "dest": "vendor/github.com/yosida95/uritemplate/v3",
+    "sha256": "65a29b6ab759cd30a1ed496a8a77b144a5683b89d505cfde51f907cb7ab9b8bd",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/yosida95/uritemplate/v3/@v/v3.0.2.zip"
+  },
+  {
+    "dest": "vendor/go.yaml.in/yaml/v3",
+    "sha256": "0317dae56eaa9e9954467c8768fd6a89ba2005f1534e2c26fce5163ad8d2ef31",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.4.zip"
+  },
+  {
+    "dest": "vendor/golang.org/x/oauth2",
+    "sha256": "0a34abf6ee35593a630bc63ec425da2c1b40d773dd5b55f4fa42e518cfba1016",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/golang.org/x/oauth2/@v/v0.35.0.zip"
+  },
+  {
+    "dest": "vendor/atomicgo.dev/cursor",
+    "sha256": "e721b9f3d02387d043f41b6865d2f3ebb803f3de425054c156d61e9e96d239ed",
+    "strip-components": 2,
+    "type": "archive",
+    "url": "https://proxy.golang.org/atomicgo.dev/cursor/@v/v0.2.0.zip"
+  },
+  {
+    "dest": "vendor/atomicgo.dev/keyboard",
+    "sha256": "909d99915516d1c4067b2706de7d98aee5736003f63eb64b6866e9c87ca1d2c4",
+    "strip-components": 2,
+    "type": "archive",
+    "url": "https://proxy.golang.org/atomicgo.dev/keyboard/@v/v0.2.9.zip"
+  },
+  {
+    "dest": "vendor/dario.cat/mergo",
+    "sha256": "67d2e9d83ca57d3a8ce1a0e0e626a7c03753b3966b58b41b95e97ca4e7b2c640",
+    "strip-components": 2,
+    "type": "archive",
+    "url": "https://proxy.golang.org/dario.cat/mergo/@v/v1.0.2.zip"
+  },
+  {
+    "dest": "vendor/github.com/AlekSi/pointer",
+    "sha256": "09d54aec25f5bb5070f76b130febbc09cd4fe15ac4285b9afcd57741d2089afa",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/!alek!si/pointer/@v/v1.2.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/Ladicle/tabwriter",
+    "sha256": "f9a6d9a50eb7225b76eaf39458cecee11ec9f0bcf2d353286379850c4b1e9d1e",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/!ladicle/tabwriter/@v/v1.0.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/Masterminds/goutils",
+    "sha256": "ef8778a20c37e98a92e3b1db5ab027cc201743a2f5bfb26ba228bf0515e20b48",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/!masterminds/goutils/@v/v1.1.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/Masterminds/semver/v3",
+    "sha256": "20cf1a0cf1820860c47cb87a0daa1422824e39ca15f47bb59a52b33bce31a239",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/!masterminds/semver/v3/@v/v3.4.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/Masterminds/sprig/v3",
+    "sha256": "c731370f7601711d1df9b4b0c9bb8488fc381b32fd3e7de97a03673e8287b719",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/!masterminds/sprig/v3/@v/v3.3.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/Microsoft/go-winio",
+    "sha256": "cd007bdb877a578efde2780bf5dd2f57dd557b5b08c3614597b820d0369ebb0f",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/!microsoft/go-winio/@v/v0.6.2.zip"
+  },
+  {
+    "dest": "vendor/github.com/ProtonMail/go-crypto",
+    "sha256": "b909c7c3b5d0b7a0879e640bc01382dbc9166bbca6fbf53ee12f2c045b9c5028",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/!proton!mail/go-crypto/@v/v1.3.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/alecthomas/chroma/v2",
+    "sha256": "e0c2532f520153fa8573e3cc30e417d3d47877da98080663885f88ce032ed59b",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/alecthomas/chroma/v2/@v/v2.23.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/aymanbagabas/go-osc52/v2",
+    "sha256": "939ebf2a5481f2172e1a5e0c318d05aef5b6d950a960556216c3da7879a927f8",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/aymanbagabas/go-osc52/v2/@v/v2.0.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/aymerick/douceur",
+    "sha256": "dcbf69760cc1a8b32384495438e1086e4c3d669b2ebc0debd92e1865ffd6be60",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/aymerick/douceur/@v/v0.2.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/blakesmith/ar",
+    "sha256": "015878daba57ba5ce7228f772b843fffa847d99c7afeb308089bef77f433c510",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/blakesmith/ar/@v/v0.0.0-20190502131153-809d4375e1fb.zip"
+  },
+  {
+    "dest": "vendor/github.com/cavaliergopher/cpio",
+    "sha256": "aea653a3acb1331beef5acf5fa4cf3c9daeb1f59759340ee2c14afb4c0abd830",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/cavaliergopher/cpio/@v/v1.0.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/chainguard-dev/git-urls",
+    "sha256": "62dee263988eca162e684a2e84e79d5550fac3bf26865933bd3c05282d01b5dc",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/chainguard-dev/git-urls/@v/v1.0.2.zip"
+  },
+  {
+    "dest": "vendor/github.com/charmbracelet/lipgloss",
+    "sha256": "626c107b5c002b297a36aab58949904266eac5c6a030face80a771084bdb279a",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/charmbracelet/lipgloss/@v/v1.1.1-0.20250404203927-76690c660834.zip"
+  },
+  {
+    "dest": "vendor/github.com/charmbracelet/x/ansi",
+    "sha256": "27d1a752129ff657a45743408a1fcea6d653322bb627933d9d0d1d3595792b4e",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/charmbracelet/x/ansi/@v/v0.11.4.zip"
+  },
+  {
+    "dest": "vendor/github.com/cloudflare/circl",
+    "sha256": "9aed6385d52ccd66e0a3b8cc093b5f0e7744640485405dd08c8ef89ef6bbeb06",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/cloudflare/circl/@v/v1.6.3.zip"
+  },
+  {
+    "dest": "vendor/github.com/containerd/console",
+    "sha256": "79f70820b6e0901d405fe742945743e561f9aa3c2ec435f2d18ed5633bd85662",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/containerd/console/@v/v1.0.5.zip"
+  },
+  {
+    "dest": "vendor/github.com/cyphar/filepath-securejoin",
+    "sha256": "bb04848c968a45eb74ca7e9236d10579c4612b40cf5cd78203ee3f604b05f9e9",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/cyphar/filepath-securejoin/@v/v0.6.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/davecgh/go-spew",
+    "sha256": "6b44a843951f371b7010c754ecc3cabefe815d5ced1c5b9409fb2d697e8a890d",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/dlclark/regexp2",
+    "sha256": "cb2418e33b59eaaf5f57874db895cb620833e7a5e6eaf5a2c2deef7d47b70610",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/dlclark/regexp2/@v/v1.11.5.zip"
+  },
+  {
+    "dest": "vendor/github.com/dominikbraun/graph",
+    "sha256": "a278c95ab09544b86f4fe4a70e7d348be82745a17dbf04a7825cab1bf0b8397b",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/dominikbraun/graph/@v/v0.23.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/dustin/go-humanize",
+    "sha256": "319404ea84c8a4e2d3d83f30988b006e7dd04976de3e1a1a90484ad94679fa46",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/dustin/go-humanize/@v/v1.0.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/emirpasic/gods",
+    "sha256": "1d75e291ac15cf9ca2fcd8bd24e2f7203abad319cd3622cd1b19db5c4fb9daa5",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/emirpasic/gods/@v/v1.18.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/fatih/color",
+    "sha256": "4dc6907b7f6807b37c21ad527d966437d398f03472115f471eaa8fe5875363d3",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/fatih/color/@v/v1.18.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/go-git/gcfg",
+    "sha256": "4cd67689e108cfd654591c4a7f693ac5110634a73dabc12686fb07854556c480",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/go-git/gcfg/@v/v1.5.1-0.20230307220236-3a3c6141e376.zip"
+  },
+  {
+    "dest": "vendor/github.com/go-task/slim-sprig/v3",
+    "sha256": "5e534ccb4157d0443f65f06b76bce67eb92b3e34766f3a14dabe86945955dbe7",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/go-task/slim-sprig/v3/@v/v3.0.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/go-task/template",
+    "sha256": "ef48b0add7e4f1cc62764e652ca9f821877836c9c05fb91544b3036e03853efb",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/go-task/template/@v/v0.2.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/gobwas/glob",
+    "sha256": "0cfe486cd63d45ed4cb5863ff1cbd14b15e4b9380dcbf80ff26991b4049f4fdf",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/gobwas/glob/@v/v0.2.3.zip"
+  },
+  {
+    "dest": "vendor/github.com/golang/groupcache",
+    "sha256": "163367355442a630b12b0b452892cd98e99fcfdf7e40b68d358be73479cc1c23",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/golang/groupcache/@v/v0.0.0-20241129210726-2c02b8208cf8.zip"
+  },
+  {
+    "dest": "vendor/github.com/google/rpmpack",
+    "sha256": "33dfedd72ba3272fd488a0838dc32b869bda88d370e0f157969db86ab7987579",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/google/rpmpack/@v/v0.7.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/gookit/color",
+    "sha256": "32fc9ce81b9c4a977a95bd3ec81ddf84095534e7d4d05ba63bb1b8d49232a66a",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/gookit/color/@v/v1.6.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/goreleaser/chglog",
+    "sha256": "19671be78a3ec90f35a49a0d2bba2bd3b60b43fe774053b3a5a8e667292a295e",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/goreleaser/chglog/@v/v0.7.4.zip"
+  },
+  {
+    "dest": "vendor/github.com/goreleaser/fileglob",
+    "sha256": "1065f10e8c28402b16ca1442fed99b8bdc354fe2e9e4987bdba2ad167325e4e3",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/goreleaser/fileglob/@v/v1.4.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/gorilla/css",
+    "sha256": "870531962ce9787f8dfa2d7a5476be66e08a133c6c75155b20c551e7ac5bc25c",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/gorilla/css/@v/v1.0.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/huandu/xstrings",
+    "sha256": "74bd0e897e5c35b1fd0e598cb8d9dfcebcb820b6edf3abf850d5404bfaaca6a2",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/huandu/xstrings/@v/v1.5.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/jbenet/go-context",
+    "sha256": "4cd0955abeea43dc4b5a08b8769e696109e0376f2a113a9b8eff13cc90cac1c7",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/jbenet/go-context/@v/v0.0.0-20150711004518-d14ea06fba99.zip"
+  },
+  {
+    "dest": "vendor/github.com/joho/godotenv",
+    "sha256": "f42307794eb323a7f173a75dec68fb91078c23f69882c1c6b642ffd9797c034c",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/joho/godotenv/@v/v1.5.1.zip"
+  },
+  {
+    "dest": "vendor/github.com/kevinburke/ssh_config",
+    "sha256": "90eecbf28af600720935f122f4b256ac677251542620493b9ea6a4659ecae397",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/kevinburke/ssh_config/@v/v1.4.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/klauspost/compress",
+    "sha256": "4e5cef30576a158c16e824ebb9c1ded91d8331bf339655e95ebb19710050c39c",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/klauspost/compress/@v/v1.18.7.zip"
+  },
+  {
+    "dest": "vendor/github.com/klauspost/cpuid/v2",
+    "sha256": "e6766f75ecfadf12fd045e4bdd9383f2a5bd3f9bd4c88a6db72861c84cf41486",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/klauspost/cpuid/v2/@v/v2.3.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/klauspost/pgzip",
+    "sha256": "8ac508e93b22dca1a731a3a4c921b57c5ed1daea7b3629a2cf85c3b7530dda84",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/klauspost/pgzip/@v/v1.2.6.zip"
+  },
+  {
+    "dest": "vendor/github.com/lithammer/fuzzysearch",
+    "sha256": "5995cacd727f57f87ec8f55345458f23c0fdb44722a9729134171bb7b5c79dcc",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/lithammer/fuzzysearch/@v/v1.1.8.zip"
+  },
+  {
+    "dest": "vendor/github.com/lucasb-eyer/go-colorful",
+    "sha256": "9c7c8ac20d1b2ffe1b43956e6be94c979d9d42f2ecc182d1bbb2c91f11647c15",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/lucasb-eyer/go-colorful/@v/v1.3.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/mattn/go-runewidth",
+    "sha256": "4a99857860b6c26557e6d275d737df8bc29a542cc28fb041d47a417515906876",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/mattn/go-runewidth/@v/v0.0.19.zip"
+  },
+  {
+    "dest": "vendor/github.com/mattn/go-zglob",
+    "sha256": "5d062a659a6d5cf505debe2338f87a1837f18d3b1a5c60d297615f35afb29d01",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/mattn/go-zglob/@v/v0.0.6.zip"
+  },
+  {
+    "dest": "vendor/github.com/microcosm-cc/bluemonday",
+    "sha256": "dbbc62b06600331e29a4d453b8b3e95b1ba48e50baddfd981a3825f8d0043011",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/microcosm-cc/bluemonday/@v/v1.0.27.zip"
+  },
+  {
+    "dest": "vendor/github.com/mitchellh/copystructure",
+    "sha256": "4a1ce1f3c66bf99883e55da50fe1b3122299b79ad1d11c5407abbd74ace12550",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/mitchellh/copystructure/@v/v1.2.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/mitchellh/hashstructure/v2",
+    "sha256": "ef2ff4040e1877ba620c0c3f6d64b21f9b1fbcee551d211701c43f694bfd20ab",
+    "strip-components": 4,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/mitchellh/hashstructure/v2/@v/v2.0.2.zip"
+  },
+  {
+    "dest": "vendor/github.com/mitchellh/reflectwalk",
+    "sha256": "c96eed6b50f00b1acdc79224e8e55f66ef3e98e3f7c6373afa3e3b8c6ef440d1",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/mitchellh/reflectwalk/@v/v1.0.2.zip"
+  },
+  {
+    "dest": "vendor/github.com/muesli/cancelreader",
+    "sha256": "f0654e7f8f8a49b02ff10a75ccaa0eb08a65aaacbc45f5ba93305276e2ac7f61",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/muesli/cancelreader/@v/v0.2.2.zip"
+  },
+  {
+    "dest": "vendor/github.com/muesli/reflow",
+    "sha256": "78e2cebf5a46a9b7c7c52d55d4ac4650cabd9135f180092e3f476293bb86696e",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/muesli/reflow/@v/v0.3.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/muesli/termenv",
+    "sha256": "ba02d3ebd9c1d87e2c2133b1f2bb61a7001b3765196e8016029ce9fe54c5c0fc",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/muesli/termenv/@v/v0.16.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/nfnt/resize",
+    "sha256": "b8e97cb14e5e5ef29d762d2dff890f6279a125990ddf9cb7ae5c4d2a015b109c",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/nfnt/resize/@v/v0.0.0-20180221191011-83c6a9932646.zip"
+  },
+  {
+    "dest": "vendor/github.com/pjbgf/sha1cd",
+    "sha256": "d72c5f828279f5e52c5642995441676c380a827b42c09724b7540a6de688a450",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/pjbgf/sha1cd/@v/v0.6.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/radovskyb/watcher",
+    "sha256": "5f22cb124d21c1b1745eaa9d40edcccef471608cbd014c6c2be1b437b187a13a",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/radovskyb/watcher/@v/v1.0.7.zip"
+  },
+  {
+    "dest": "vendor/github.com/remyoudompheng/bigfft",
+    "sha256": "9be16c32c384d55d0f7bd7b03f1ff1e9a4e4b91b000f0aa87a567a01b9b82398",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/remyoudompheng/bigfft/@v/v0.0.0-20230129092748-24d4a6f8daec.zip"
+  },
+  {
+    "dest": "vendor/github.com/rivo/uniseg",
+    "sha256": "b995e4aa0cc1e5779cc61138ac925cb8c1e963e40c80e4b93ee8553812ebb792",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/rivo/uniseg/@v/v0.4.7.zip"
+  },
+  {
+    "dest": "vendor/github.com/rjeczalik/notify",
+    "sha256": "1e4deb1a7723ed8cff074f6d10299f35f07caf6a90f99ed34f33d0a9cfb1b07a",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/rjeczalik/notify/@v/v0.9.3.zip"
+  },
+  {
+    "dest": "vendor/github.com/sajari/fuzzy",
+    "sha256": "cea020402f64ffb726b10f8269bddf1f807b8fac54c9e496e8e1c7b05699daaf",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/sajari/fuzzy/@v/v1.0.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/sergi/go-diff",
+    "sha256": "63aef1860b251af1421ba0a014a6bb08a60833f13f948f3d88d66754bb484f53",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/sergi/go-diff/@v/v1.4.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/shopspring/decimal",
+    "sha256": "751d4cd3460984afc72973d2a0df56ed9b10499c5cd0508d7f2207245d9e3315",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/shopspring/decimal/@v/v1.4.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/skeema/knownhosts",
+    "sha256": "b4bba0494171ccdbbebd46c4e2b494d284ea07c3719e85694f5bc7867513ddf2",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/skeema/knownhosts/@v/v1.3.2.zip"
+  },
+  {
+    "dest": "vendor/github.com/spf13/cast",
+    "sha256": "7c7ba27f9979ada980c2a69f6b2fdf7b4ce1f2b766e245c0a4716f546ad7ddce",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/spf13/cast/@v/v1.10.0.zip"
+  },
+  {
+    "dest": "vendor/github.com/spf13/pflag",
+    "sha256": "a246b8c9d3daa87d6c634cdfee1bdf7fa53d5817eeef4fa0c6da43edd12de4ca",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/spf13/pflag/@v/v1.0.10.zip"
+  },
+  {
+    "dest": "vendor/github.com/ulikunitz/xz",
+    "sha256": "ca1830f9abc6c99a003ad28f2b145ea0af0c99d5769ddff08d23ce055959fd12",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/ulikunitz/xz/@v/v0.5.15.zip"
+  },
+  {
+    "dest": "vendor/github.com/xanzy/ssh-agent",
+    "sha256": "19a86c2623b20cc98687bddd89e3f023db0ca51c8bc9e38b9ad9c56e5b7d110d",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/xanzy/ssh-agent/@v/v0.3.3.zip"
+  },
+  {
+    "dest": "vendor/github.com/xo/terminfo",
+    "sha256": "b8f4270191e08e135e932dfe168769046a4268ec7f3892593b1d773b2c5fa4cf",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/xo/terminfo/@v/v0.0.0-20220910002029-abceb7e1c41e.zip"
+  },
+  {
+    "dest": "vendor/github.com/yuin/goldmark",
+    "sha256": "767b878bee332425b40b47cddf5eadc694c009d1f1d6897aa09f98feb1439042",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/yuin/goldmark/@v/v1.7.17.zip"
+  },
+  {
+    "dest": "vendor/github.com/yuin/goldmark-emoji",
+    "sha256": "a993ef47fd534db3246a5676611906bf9636dae575c6526410db4c60f38cdb2a",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/yuin/goldmark-emoji/@v/v1.0.6.zip"
+  },
+  {
+    "dest": "vendor/github.com/zalando/go-keyring",
+    "sha256": "8dea1c2777e7275317e5011f54cddb252c017a7e152558c4fcac84fa5101cf4e",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/zalando/go-keyring/@v/v0.2.6.zip"
+  },
+  {
+    "dest": "vendor/github.com/zeebo/xxh3",
+    "sha256": "0cd36657902317f81f3d31b217ebaca6f98dfb665f1af611d1db0904a689bcd1",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/github.com/zeebo/xxh3/@v/v1.1.0.zip"
+  },
+  {
+    "dest": "vendor/gitlab.com/digitalxero/go-conventional-commit",
+    "sha256": "7c381317b688198dd3382b1c9948057262f1eb0842373562d5eb5d952e69c8c9",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/gitlab.com/digitalxero/go-conventional-commit/@v/v1.0.7.zip"
+  },
+  {
+    "dest": "vendor/golang.org/x/crypto",
+    "sha256": "856c916b92f1fc5b53983c04f6249f632f56c47ebc003bbcdfc503500dfb58b8",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/golang.org/x/crypto/@v/v0.57.0.zip"
+  },
+  {
+    "dest": "vendor/golang.org/x/exp",
+    "sha256": "de285d08489fcd4d420a8561501e75b5124db0a48121dfc26e811959f518db4e",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/golang.org/x/exp/@v/v0.0.0-20260410095643-746e56fc9e2f.zip"
+  },
+  {
+    "dest": "vendor/golang.org/x/image",
+    "sha256": "e6988c7fd5f3ec02ae27d07e6ae6542e0d9ed7a6844b4e6a952518eafc618d8e",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/golang.org/x/image/@v/v0.45.0.zip"
+  },
+  {
+    "dest": "vendor/golang.org/x/mod",
+    "sha256": "201e678d0a35b18b246abe58d80017b75d60be21cbaf4cbb9e963b48872565a9",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/golang.org/x/mod/@v/v0.41.0.zip"
+  },
+  {
+    "dest": "vendor/golang.org/x/net",
+    "sha256": "052e0453db47a96ae9567503e7c95ea925ab52682cb1cec31250541f7160107e",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/golang.org/x/net/@v/v0.60.0.zip"
+  },
+  {
+    "dest": "vendor/golang.org/x/sync",
+    "sha256": "c19a11baba5c1a093cb4fd2f6d0d8d79673c97a82cb0fe2d693c9b6ad84f0f82",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/golang.org/x/sync/@v/v0.23.0.zip"
+  },
+  {
+    "dest": "vendor/golang.org/x/text",
+    "sha256": "a7b64e003056b6470303f408202098d8f3714a115f23091b8cac85edeb265476",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/golang.org/x/text/@v/v0.42.0.zip"
+  },
+  {
+    "dest": "vendor/gopkg.in/warnings.v0",
+    "sha256": "c412b1f704c1e8ba59b6cfdb1072f8be847c03f77d6507c692913d6d9454e51c",
+    "strip-components": 2,
+    "type": "archive",
+    "url": "https://proxy.golang.org/gopkg.in/warnings.v0/@v/v0.1.2.zip"
+  },
+  {
+    "dest": "vendor/gopkg.in/yaml.v2",
+    "sha256": "ede49e27c4cca6cdd2ec719aed8ea4d363710cceb3d411e7a786fbdec0d391fd",
+    "strip-components": 2,
+    "type": "archive",
+    "url": "https://proxy.golang.org/gopkg.in/yaml.v2/@v/v2.4.0.zip"
+  },
+  {
+    "dest": "vendor/howett.net/plist",
+    "sha256": "401b47ed2b21c4f60ad343b325ae3f7307727a230f63cdddf080b635ce1e0ce4",
+    "strip-components": 2,
+    "type": "archive",
+    "url": "https://proxy.golang.org/howett.net/plist/@v/v1.0.2-0.20250314012144-ee69052608d9.zip"
+  },
+  {
+    "dest": "vendor/modernc.org/libc",
+    "sha256": "9a626f7d28c3e9cbc858b066d0263e2c5d310d3dcc79946d2207a0111946c58a",
+    "strip-components": 2,
+    "type": "archive",
+    "url": "https://proxy.golang.org/modernc.org/libc/@v/v1.67.6.zip"
+  },
+  {
+    "dest": "vendor/modernc.org/mathutil",
+    "sha256": "5be0da18eb557a1198bfe370e37022f2dbdb9cdc5d63130fc8e8330ab240bd2e",
+    "strip-components": 2,
+    "type": "archive",
+    "url": "https://proxy.golang.org/modernc.org/mathutil/@v/v1.7.1.zip"
+  },
+  {
+    "dest": "vendor/modernc.org/memory",
+    "sha256": "4930b81d10818a6d11497204fe06b2edc359136a7881586363caa694c8607d0c",
+    "strip-components": 2,
+    "type": "archive",
+    "url": "https://proxy.golang.org/modernc.org/memory/@v/v1.11.0.zip"
+  },
+  {
+    "dest": "vendor/mvdan.cc/sh/v3",
+    "sha256": "e5c1949ada636589ba1d0621274bd6d2e7b46f9def4181cc4fb0e97b7a8779ef",
+    "strip-components": 3,
+    "type": "archive",
+    "url": "https://proxy.golang.org/mvdan.cc/sh/v3/@v/v3.12.0.zip"
+  }
+]

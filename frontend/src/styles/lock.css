@@ -1,0 +1,18 @@
+/* ---- lock screen ---- */
+.lockscreen{flex:1;min-height:0;display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center;padding:calc(var(--strip) + 32px) 24px 20px;overflow-y:auto}
+.lockbox{align-self:center;display:grid;justify-items:center;gap:16px;width:100%;max-width:460px;padding:36px 32px 28px;border-radius:var(--r-24);background:var(--surface);border:1px solid var(--border-strong);box-shadow:var(--shadow-pop);text-align:center;animation:pop var(--dur-3) var(--ease)}
+.lockbox h1{font:var(--t-big);letter-spacing:-.01em}
+.lockbox .field,.lockbox .note,.lockbox .digitsbox,.lockbox .lockways,.lockbox .lockform{width:100%}
+.lockbox .field>.top{justify-content:center}.lockbox .note{text-align:left}
+.lockmore{justify-content:center;gap:6px 20px}
+.lockways{display:grid;gap:10px}.lockways .help{width:100%}.lockways .help[disabled]{opacity:.6;cursor:progress}
+.lockform{display:grid;gap:16px;min-width:0}.lockbox .lockform{text-align:left}
+.lockfoot{display:flex;align-items:center;gap:8px;padding-top:20px;font:var(--t-small);color:var(--text-4)}
+.input.pin{letter-spacing:.5em;text-indent:.5em}.input.pin::placeholder{letter-spacing:.5em}
+.dialog .input.pin{height:var(--ctl-lg);font-size:20px}
+.asktile{width:72px;height:72px;background:var(--accent-soft);color:var(--accent-text)}
+.dialog.center .digitsbox{width:100%}
+
+/* ---- privacy screen ---- */
+.win[data-private] :is(.prow .poster,.prow .tt,.bi .strong,.bh .t,.wk b,.arow .rav,.arow .t,.me .rav,.me .t,.head>.rav,.head h1,.detail h2,.fcard .t,.dest .dh .rav,.dest .dh .t b,.dest .why,.popt .clip,.media,.chip .rav,.chip .clip,.brow .bt,.cmp .area,.cmp .tag,#ctitle,.item>.rav,.item>.rav+.t b){filter:blur(var(--veil,7px));transition:filter var(--dur-1) var(--ease)}
+.win[data-private] :is(.prow,.bi,.bh,.wk,.arow,.me,.head,.detail>.row,.fcard,.dest,.popt,.media,.chip,.brow,.item):is(:hover,:focus-visible),.win[data-private] .cmp .field:is(:hover,:focus-within){--veil:0px}

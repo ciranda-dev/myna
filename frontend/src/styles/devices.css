@@ -1,0 +1,56 @@
+/* ---- devices, network, linking ---- */
+.qrcard{background:#fff;border:1px solid var(--border);border-radius:var(--r-24);padding:14px;line-height:0;transition:opacity var(--dur-2) var(--ease)}
+.qrcard img{display:block;width:232px;height:232px;image-rendering:pixelated}
+.qrbox{position:relative;display:block}
+.qrlogo{position:absolute;left:50%;top:50%;width:22%;aspect-ratio:1;transform:translate(-50%,-50%);display:grid;place-items:center;background:#fff;border-radius:22%;box-shadow:0 0 0 3px #fff}.qrlogo svg{width:84%;height:84%}
+.qrcard.dim{opacity:.25}
+.qrwait{display:block;width:232px;height:232px;border-radius:var(--r-12);background:linear-gradient(90deg,#eef0f4,#f8f9fb,#eef0f4);background-size:200% 100%;animation:shimmer 1.2s linear infinite}
+@keyframes shimmer{to{background-position:-200% 0}}
+.dialog.center.adddev{padding-top:24px;padding-bottom:24px}
+.codefield.linkcode{width:100%;height:78px;box-sizing:border-box;padding:10px 12px 10px 18px}
+.adddev{grid-template-columns:minmax(0,1fr)}
+.codefield.linkcode .all{white-space:normal;word-break:break-all;line-height:1.4;letter-spacing:.02em;font-size:13px;text-align:left;max-height:100%;overflow:auto}
+.codefield.linkcode .link{font:700 14px/1 var(--font);letter-spacing:0;padding:6px 8px}
+.linkstate{color:var(--text-2)}.linkstate>svg{color:var(--success)}
+.dot.pulse{animation:pulse 1.2s infinite}.dot.wait{background:var(--link)}
+.adddev .lockline{padding-bottom:0}
+
+.req{display:flex;gap:18px;align-items:flex-start}
+.req.set-card{flex-direction:row}
+.req .tile{width:56px;height:56px;background:var(--accent-soft);color:var(--accent-text)}
+.req__body{flex:1;min-width:0;display:grid;gap:14px}
+.req__body h2{font:var(--t-head)}
+.req__body p{color:var(--text-2)}
+.req.center{flex-direction:column;align-items:center;text-align:center;width:100%}
+.req.center .tile{width:72px;height:72px}
+.req.center .req__body{width:100%}
+.req.center h2{font:800 24px/1.25 var(--font)}
+.req.center .field{text-align:left}
+.input.digits{height:56px;font:800 26px/1 var(--font);letter-spacing:.16em;text-align:center}
+.input.digits::placeholder{color:var(--text-4);letter-spacing:.16em}
+
+.devtile{position:relative}
+.devtile .dot{position:absolute;right:-2px;bottom:-2px;width:12px;height:12px;border:2px solid var(--surface)}
+.devtag{font-weight:600}
+.devrows .item .t b{min-width:0}
+.devrows .item .rename{max-width:280px}
+.btn.ghost.red{color:var(--danger)}
+.reconn{display:grid;gap:8px;list-style:none}
+.reconn li{display:flex;align-items:center;gap:10px;font:var(--t-small)}
+.reconnect .row{flex-wrap:wrap}
+
+.netstate .row{font-weight:700}
+.netstate.ok .row{color:var(--success)}
+.netstate.idle .row{color:var(--text-2)}
+
+.welcome .others{gap:6px 20px}
+.digitsbox{display:grid;justify-items:center;gap:8px;padding:20px;border-radius:var(--r-16);background:var(--panel);border:1px solid var(--accent-border)}
+.digitsbox b{font:800 clamp(22px,2.5vw,34px)/1.1 var(--font);letter-spacing:.12em;color:var(--accent-text);white-space:nowrap}
+.linking .steps4{padding:4px 2px}
+.welcome .linkform{gap:12px}
+.linkform .area{min-height:64px;height:64px}
+@media (max-height:700px){.dialog.center.adddev{padding:16px 28px}.adddev>.rav{width:48px!important;height:48px!important}.qrcard img,.qrwait{width:132px;height:132px}.qrcard{padding:10px}.adddev{gap:10px;padding-top:18px;padding-bottom:16px}.codefield.linkcode{height:62px;padding-top:6px;padding-bottom:6px}.codefield.linkcode .all{font-size:12px;line-height:1.35}.welcome .linkform,.welcome .linking{padding:24px}}
+.linking .steps4 li{font:var(--t-body)}
+.relaykeys{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:12px}.relaykeys ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;width:100%}.relaykeys li{display:flex;flex-direction:column;gap:2px;font:var(--t-small);color:var(--text-3)}.relaykeys code{color:var(--text-2);word-break:break-all;user-select:all}
+.relaydlg{width:520px}.relaydlg .formcol{display:flex;flex-direction:column;gap:14px}
+.linkkey code{word-break:break-all;user-select:all;color:var(--text-2)}

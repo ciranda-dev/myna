@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright 2026 Ciranda -->
+<component type="desktop-application">
+  <id>dev.ciranda.myna</id>
+
+  <name>Myna</name>
+  <summary>Post one video to every network</summary>
+
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>AGPL-3.0-only</project_license>
+
+  <developer id="dev.ciranda">
+    <name>Ciranda</name>
+  </developer>
+
+  <description>
+    <p>Myna sends a video to YouTube, TikTok, LinkedIn, Instagram, Bluesky and X, and pictures to LinkedIn, Bluesky and X, from your desktop. Write the post once, then give each account its own text, options and time.</p>
+    <p>Your account is 24 words kept in your computer's keychain: no email and no password. Videos go straight from your computer to each platform, with your own developer keys, and never through a server of ours. Your computers sync with each other, peer to peer and encrypted.</p>
+    <ul>
+      <li>Several accounts per platform, scheduling per destination and batches of many posts</li>
+      <li>Follow-ups that share a video's link on another network once it is public</li>
+      <li>A sync that finds posts deleted or changed on the platforms</li>
+      <li>Stats of every channel and video, read straight from each platform</li>
+      <li>A command line and an MCP server for AI agents, whose posts wait for your approval</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">dev.ciranda.myna.desktop</launchable>
+  <provides>
+    <binary>myna</binary>
+  </provides>
+
+  <url type="homepage">https://myna.ciranda.dev</url>
+  <url type="bugtracker">https://github.com/ciranda-dev/myna/issues</url>
+  <url type="vcs-browser">https://github.com/ciranda-dev/myna</url>
+  <url type="contribute">https://github.com/ciranda-dev/myna/blob/main/CONTRIBUTING.md</url>
+
+  <branding>
+    <color type="primary" scheme_preference="light">#ffc21a</color>
+    <color type="primary" scheme_preference="dark">#6b4c00</color>
+  </branding>
+
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-info">mild</content_attribute>
+  </content_rating>
+
+  <recommends>
+    <display_length compare="ge">960</display_length>
+  </recommends>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/ciranda-dev/myna/v0.1.0/packaging/flatpak/screenshots/welcome.png</image>
+      <caption>The first run, which creates an account from 24 words or restores one</caption>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="0.1.0" date="2026-12-10">
+      <description>
+        <p>The first release. Post a video to YouTube, TikTok, LinkedIn, Instagram, Bluesky and X, schedule it per account, sync your computers peer to peer, and let AI agents prepare posts through the command line or MCP.</p>
+      </description>
+    </release>
+  </releases>
+</component>

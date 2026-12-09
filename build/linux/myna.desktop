@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Myna
+Exec=myna
+Icon=myna
+Categories=AudioVideo;Video;
+Comment=Post a video once and send it to all your social networks
+Terminal=false
+Keywords=video;social;schedule;youtube;tiktok;instagram;facebook;linkedin;bluesky;
+Version=1.0
+StartupNotify=false

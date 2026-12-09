@@ -1,0 +1,85 @@
+name: myna-app
+title: Myna
+summary: Post a video once and send it to all your social networks
+description: |
+  Myna publishes and schedules one video, or a set of pictures, on YouTube, TikTok,
+  LinkedIn, Instagram, Bluesky and X, from your computer, with your own accounts and
+  developer keys. Nothing passes through a server of ours.
+
+  Myna keeps your recovery words, logins and sync keys in the system keyring. Until
+  the store connects it for you, connect it once:
+
+      sudo snap connect myna-app:password-manager-service
+
+  The command line and the MCP server for agents are inside: run `myna-app.myna help`.
+adopt-info: myna
+license: AGPL-3.0-only
+website: https://myna.ciranda.dev
+source-code: https://github.com/ciranda-dev/myna
+issues: https://github.com/ciranda-dev/myna/issues
+contact: hello@ciranda.dev
+icon: build/linux/icons/hicolor/512x512/apps/myna.png
+base: core24
+grade: stable
+confinement: strict
+
+platforms:
+  amd64:
+  arm64:
+
+apps:
+  myna:
+    command: bin/myna
+    desktop: usr/share/applications/myna.desktop
+    extensions: [gnome]
+    environment:
+      # one data folder for every revision: the running window and a newer CLI after a refresh share it
+      MYNA_DATA: $SNAP_USER_COMMON/Myna
+    plugs:
+      - home
+      - network
+      - network-bind
+      - password-manager-service
+      - removable-media
+      # the tray icon, a StatusNotifierItem
+      - unity7
+      - single-instance-client
+    slots:
+      - single-instance
+
+plugs:
+  # a second launch hands its arguments to the running Myna, which shows its window
+  single-instance-client:
+    interface: dbus
+    bus: session
+    name: dev.ciranda.myna.SingleInstance
+
+slots:
+  # Wails' single-instance lock owns this name on the session bus (UniqueID in internal/app/run.go)
+  single-instance:
+    interface: dbus
+    bus: session
+    name: dev.ciranda.myna.SingleInstance
+
+parts:
+  myna:
+    plugin: nil
+    source: .
+    build-snaps:
+      - go/1.26/stable
+      - node/24/stable
+    build-packages:
+      - gcc
+      - pkg-config
+    override-build: |
+      version="$(sed -n 's/^  version: "\(.*\)".*/\1/p' build/config.yml)"
+      [ -n "$version" ] && [ "$(printf '%s\n' "$version" | wc -l)" -eq 1 ] || { echo "no single version in build/config.yml" >&2; exit 1; }
+      craftctl set version="$version"
+      wails="$(go list -m -f '{{.Version}}' github.com/wailsapp/wails/v3)"
+      go install github.com/wailsapp/wails/v3/cmd/wails3@"$wails"
+      # gnome-46-2404 has WebKitGTK for GTK 3 (webkit2gtk-4.1), not webkitgtk-6.0 for GTK 4
+      PATH="$(go env GOPATH)/bin:$PATH" wails3 task linux:build EXTRA_TAGS=gtk3
+      install -Dm755 bin/myna "$CRAFT_PART_INSTALL/bin/myna"
+      install -Dm644 build/linux/myna.desktop "$CRAFT_PART_INSTALL/usr/share/applications/myna.desktop"
+      mkdir -p "$CRAFT_PART_INSTALL/usr/share/icons"
+      cp -r build/linux/icons/hicolor "$CRAFT_PART_INSTALL/usr/share/icons/"

@@ -1,0 +1,10 @@
+/* ---- welcome ---- */
+.welcome{height:100%;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:start;gap:48px;padding:48px 8%;position:relative;overflow-x:hidden;overflow-y:auto}
+.welcome>*{margin-block:auto}
+.welcome .pitch{display:grid;gap:24px;justify-items:start}.welcome .pitch p{font:600 20px/1.5 var(--font);color:var(--text-2);max-width:24ch}
+.welcome .formcol{display:grid;gap:16px;max-width:460px;width:100%;justify-self:end;padding:32px;border-radius:var(--r-24);background:var(--surface);border:1px solid var(--border-strong);box-shadow:var(--shadow-pop)}
+.welcome h1{font:var(--t-big)}
+.echo-wm{display:grid;font:900 76px/.86 var(--font);letter-spacing:-.03em}
+.echo-wm span:nth-child(2){margin-left:.3em;color:var(--accent);opacity:.9}.echo-wm span:nth-child(3){margin-left:.6em;color:var(--blue);opacity:.8}
+@media (prefers-reduced-motion:no-preference){.echo-wm.anim span{animation:stepin var(--dur-echo) var(--ease) both}.echo-wm.anim span:nth-child(2){animation-delay:180ms}.echo-wm.anim span:nth-child(3){animation-delay:360ms}}
+
