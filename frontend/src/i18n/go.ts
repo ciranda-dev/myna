@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { goTexts } from "@/i18n/go/en";
 import { goPtBR } from "@/i18n/go/pt-BR";
 import { goEs } from "@/i18n/go/es";

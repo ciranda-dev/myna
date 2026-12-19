@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useSyncExternalStore } from "react";
 import * as PlatformService from "@bindings/platformservice";
 import * as PostService from "@bindings/postservice";

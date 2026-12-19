@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useState, type FormEvent } from "react";
 import * as AccountService from "@bindings/accountservice";
 import { setIdentity } from "@/lib/live";

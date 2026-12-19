@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import type { Account, Creator, Length, Media, NewPost, PlatformInfo, Post, Preview, Target } from "@bindings/models";
 import { clock, duration, fromInputs, when } from "@/lib/format";
 import { captioned, effective, needsCreator, rulesProblem, schemaProblems } from "@/lib/schema";

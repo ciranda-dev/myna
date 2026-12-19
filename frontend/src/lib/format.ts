@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { dateTime, num, relative, t } from "@/i18n/index";
 
 const pad = (n: number) => String(n).padStart(2, "0");

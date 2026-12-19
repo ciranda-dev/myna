@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { memo } from "react";
 import { changeLine, compact, count, type Total } from "@/lib/stats";
 import { useT } from "@/i18n/index";

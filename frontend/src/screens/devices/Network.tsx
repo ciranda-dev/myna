@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { Clipboard } from "@wailsio/runtime";
 import { retryLive, useLive, versionLabel } from "@/lib/live";
 import { networkName, systemName } from "@/lib/format";

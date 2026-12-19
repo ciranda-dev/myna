@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { memo, type CSSProperties } from "react";
 import { compact, niceMax, tickLabel, ticks, type Series } from "@/lib/stats";
 import { seriesColor } from "@/screens/stats/palette";

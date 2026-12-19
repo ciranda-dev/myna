@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { Fragment, type ReactNode } from "react";
 
 // rich turns the <tag>words</tag> of a translated text into elements, so a translation can move them.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useState, type ReactNode } from "react";
 import type { Account, PlatformInfo, Post, Target } from "@bindings/models";
 import { postTime, targetTime } from "@/lib/status";

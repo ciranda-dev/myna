@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { LockState } from "@bindings/models";
 import { loadLock } from "@/lib/guard";

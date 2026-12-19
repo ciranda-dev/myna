@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useEffect, useState } from "react";
 import * as PostService from "@bindings/postservice";
 import { addVideos, type Draft } from "@/lib/compose";

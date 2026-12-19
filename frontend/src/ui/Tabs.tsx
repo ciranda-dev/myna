@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import type { KeyboardEvent, ReactNode } from "react";
 
 export function TabList({ label, children, className = "tabs" }: { label: string; children: ReactNode; className?: string }) {

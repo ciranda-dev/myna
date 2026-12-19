@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { Fragment, useState, type ReactNode } from "react";
 import { Icon, type IconName } from "@/ui/icons";
 import { Button } from "@/ui/Button";

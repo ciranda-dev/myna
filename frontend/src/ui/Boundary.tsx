@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { Component, type ReactNode } from "react";
 import { useT } from "@/i18n/index";
 import { Button } from "@/ui/Button";

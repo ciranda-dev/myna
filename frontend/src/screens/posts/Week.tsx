@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useMemo, useState } from "react";
 import type { Post } from "@bindings/models";
 import { useLive } from "@/lib/live";

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { Bird, Branch, Credit, Leaf, Scene } from "@/screens/scenes/art";
 import { useT } from "@/i18n/index";
 

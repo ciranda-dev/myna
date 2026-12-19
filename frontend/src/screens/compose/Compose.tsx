@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import * as PostService from "@bindings/postservice";
 import type { Length, Plan, Preview } from "@bindings/models";

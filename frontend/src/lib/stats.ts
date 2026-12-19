@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import type { AccountStats, Numbers, StatsNeed, TagStats, TotalsAt, VideoStats } from "@bindings/models";
 import { duration, when } from "@/lib/format";
 import { num, t, type Key } from "@/i18n/index";

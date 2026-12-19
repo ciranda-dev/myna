@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import type { Problem } from "@bindings/models";
 import { t, type Key } from "@/i18n/index";
 import { goText } from "@/i18n/go";

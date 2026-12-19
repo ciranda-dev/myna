@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useSyncExternalStore } from "react";
 import { en, type Key } from "@/i18n/en";
 import { ptBR } from "@/i18n/pt-BR";

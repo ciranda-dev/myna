@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { createContext, useContext } from "react";
 import type { Media, Post } from "@bindings/models";
 

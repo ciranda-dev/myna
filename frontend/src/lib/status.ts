@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import type { PlatformInfo, Post, Target } from "@bindings/models";
 import { clock, platformName, readable } from "@/lib/format";
 import { t, type Key } from "@/i18n/index";

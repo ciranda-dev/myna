@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import type { Identity, LockState, Privacy } from "@bindings/models";
 import { countdown } from "@/lib/format";
 import { t, type Key } from "@/i18n/index";

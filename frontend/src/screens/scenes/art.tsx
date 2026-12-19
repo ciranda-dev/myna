@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useId, type ReactNode } from "react";
 import { CirandaSymbol, MynaHead } from "@/ui/icons";
 import { useT } from "@/i18n/index";

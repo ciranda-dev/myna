@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { memo, useState, type CSSProperties } from "react";
 import { Img, Skeleton } from "@/ui/Bits";
 

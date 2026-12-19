@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import type { GoText } from "@/i18n/go";
 
 export const goEs: Record<GoText, string> = {

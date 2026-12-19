@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { memo } from "react";
 import type { BatchStatus, PlatformInfo, Post } from "@bindings/models";
 import { useLive } from "@/lib/live";

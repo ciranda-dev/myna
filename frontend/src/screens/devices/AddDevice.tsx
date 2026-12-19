@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useEffect, useState } from "react";
 import { Clipboard, Events } from "@wailsio/runtime";
 import * as DeviceService from "@bindings/deviceservice";

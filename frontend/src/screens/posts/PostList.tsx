@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import type { ReactNode } from "react";
 import type { Post } from "@bindings/models";
 import type { DayGroup } from "@/lib/posts";

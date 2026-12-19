@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import type { Lang } from "@/i18n/index";
 
 // Each language's flag, drawn here: emoji flags show as letters on Windows.

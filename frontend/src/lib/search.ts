@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import type { Post } from "@bindings/models";
 import { platformName } from "@/lib/format";
 

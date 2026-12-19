@@ -142,6 +142,10 @@ Myna syncs your devices over the public Kolo network by default. `MYNA_BOOTSTRAP
 
 Built by [Ciranda](https://ciranda.dev) on [Kolo](https://kolo.ciranda.dev), with [Wails 3](https://wails.io) (Go and React).
 
+## Help
+
+For help or a question, write to support@ciranda.dev. For a bug or an idea, open an issue. For a security problem, see [SECURITY.md](SECURITY.md).
+
 ## License
 
-Licensed under the [GNU Affero General Public License v3.0](LICENSE). "Myna" and its logo are trademarks of Ciranda: a fork must use another name and logo. The interface uses the Nunito font (SIL Open Font License 1.1, in `frontend/public/fonts/OFL.txt`), bundled with the app so it makes no network request.
+[AGPL-3.0-only](LICENSE). The interface uses the Nunito font (SIL Open Font License 1.1, in `frontend/public/fonts/OFL.txt`), bundled with the app so it makes no network request. The Capy and Myna names and logos are Ciranda's ([TRADEMARKS.md](TRADEMARKS.md)): a fork must use its own. Contributions are accepted under the [CLA](CLA.md).

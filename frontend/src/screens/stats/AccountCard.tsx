@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { memo, useMemo, type CSSProperties } from "react";
 import type { AccountStats } from "@bindings/models";
 import { platformName } from "@/lib/format";

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { Fragment, memo, useCallback, useMemo, useState } from "react";
 import { Browser } from "@wailsio/runtime";
 import type { AccountStats, Numbers, VideoStats } from "@bindings/models";
