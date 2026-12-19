@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import * as PrivacyService from "@bindings/privacyservice";
 import type { LockState } from "@bindings/models";

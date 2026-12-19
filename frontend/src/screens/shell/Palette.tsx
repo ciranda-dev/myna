@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useMemo, useRef, useState, type ReactNode } from "react";
 import { retryLive, useLive } from "@/lib/live";
 import { combine } from "@/lib/load";

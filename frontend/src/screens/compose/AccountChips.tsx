@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import type { Account, PlatformInfo } from "@bindings/models";
 import { useNav } from "@/lib/route";
 import { retryLive, useLive } from "@/lib/live";

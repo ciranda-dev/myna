@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useEffect, useState } from "react";
 import type { Account, Length, Plan, PlatformInfo, Preview } from "@bindings/models";
 import { planHint, textFor, timeFor, type CreatorState, type Draft } from "@/lib/compose";

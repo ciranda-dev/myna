@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useState, type ReactNode } from "react";
 import type { Identity } from "@bindings/models";
 import { useNav, type SettingsPage } from "@/lib/route";

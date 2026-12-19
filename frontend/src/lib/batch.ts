@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import type { Account, BatchSchedule, BatchTime, Length, Media, NewBatch, PlatformInfo } from "@bindings/models";
 import { blankTarget, newKey, tagsLength } from "@/lib/compose";
 import { dateInput, fromInputs, when } from "@/lib/format";

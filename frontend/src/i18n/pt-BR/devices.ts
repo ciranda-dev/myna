@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import type en from "@/i18n/en/devices";
 import type { Translation } from "@/i18n/types";
 

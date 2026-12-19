@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { lockCard, lockLine, lockModes, lockRemoved, newPinError, pinDigits, pinReady, screenOn, usesTouchID, waitLine, wordsGate, wordsReminder } from "@/lib/lock";

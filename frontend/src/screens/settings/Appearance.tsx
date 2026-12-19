@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { usePref, usePrefValue } from "@/lib/prefs";
 import { themeOf, type Theme } from "@/lib/theme";
 import { LANGUAGES, computerLanguage, isAuto, pickLanguage, useLang, useT, type Key } from "@/i18n/index";

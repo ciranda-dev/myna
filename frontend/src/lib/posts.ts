@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import type { Account, Post } from "@bindings/models";
 import { postGroup, postTime, type Group } from "@/lib/status";
 import { dayLabel, platformName, sameDay } from "@/lib/format";

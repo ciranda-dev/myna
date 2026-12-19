@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { onPrefs } from "@/lib/prefs";
 
 export type Theme = "dark" | "light" | "system";

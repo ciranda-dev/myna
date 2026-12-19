@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import * as PlatformService from "@bindings/platformservice";
 import { errorToast } from "@/lib/errors";
 import { kindsOff } from "@/lib/notifications";

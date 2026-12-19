@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import type { UpdateStatus } from "@bindings/models";
 import { ago } from "@/lib/format";
 import { goText } from "@/i18n/go";

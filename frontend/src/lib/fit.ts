@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import type { Account, Media, PlatformInfo } from "@bindings/models";
 import { num, t } from "@/i18n/index";
 import { goText } from "@/i18n/go";

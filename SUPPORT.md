@@ -2,7 +2,7 @@
 
 ## Questions
 
-Discussions are not enabled. To ask a question, open an [issue](https://github.com/ciranda-dev/myna/issues/new/choose) and start the title with "Question:". Please read the README first, and search the existing issues.
+Discussions are not enabled. For help or a question, write to support@ciranda.dev, or open an [issue](https://github.com/ciranda-dev/myna/issues/new/choose) and start the title with "Question:". Please read the README first, and search the existing issues.
 
 ## Bugs and feature requests
 
@@ -10,7 +10,11 @@ Use the issue forms: "Bug report" for something that does not work, "Feature req
 
 ## Security problems
 
-Do not open a public issue for a security problem. Use the [private report](https://github.com/ciranda-dev/myna/security/advisories/new).
+Do not open a public issue for a security problem. Use the [private report](https://github.com/ciranda-dev/myna/security/advisories/new), or write to hello@ciranda.dev.
+
+## Privacy
+
+For a privacy question, write to privacy@ciranda.dev.
 
 ## Status
 

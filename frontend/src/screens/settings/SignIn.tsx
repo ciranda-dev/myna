@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useState, type FormEvent } from "react";
 import { Browser } from "@wailsio/runtime";
 import * as PlatformService from "@bindings/platformservice";

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { CirandaSymbol } from "@/ui/icons";
 import { Bird, Branch, Firefly, Ghost, Scene } from "@/screens/scenes/art";
 import { useT, type Key } from "@/i18n/index";

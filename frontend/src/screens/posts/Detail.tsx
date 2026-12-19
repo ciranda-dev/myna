@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useMemo, useState, type ReactNode } from "react";
 import { Browser, Clipboard } from "@wailsio/runtime";
 import * as PostService from "@bindings/postservice";

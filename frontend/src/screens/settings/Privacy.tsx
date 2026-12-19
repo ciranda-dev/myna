@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useState } from "react";
 import * as PrivacyService from "@bindings/privacyservice";
 import { savePrivacy, setLock, useGuard } from "@/lib/guard";

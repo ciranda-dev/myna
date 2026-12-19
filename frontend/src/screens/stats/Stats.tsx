@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Events } from "@wailsio/runtime";
 import { useLive } from "@/lib/live";

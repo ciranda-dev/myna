@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { memo, useState, type DragEvent } from "react";
 import type { BatchField, BatchItem } from "@/lib/batch";
 import { size, duration } from "@/lib/format";

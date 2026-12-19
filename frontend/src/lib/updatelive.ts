@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useEffect, useState } from "react";
 import { Events } from "@wailsio/runtime";
 import * as UpdateService from "@bindings/updateservice";

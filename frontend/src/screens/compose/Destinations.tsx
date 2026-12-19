@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import type { Account, Length, Plan, PlatformInfo, Preview } from "@bindings/models";
 import type { CreatorState, Draft, Issue } from "@/lib/compose";
 import { Avatar } from "@/ui/Avatar";

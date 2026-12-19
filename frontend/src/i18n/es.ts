@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import common from "@/i18n/es/common";
 import app from "@/i18n/es/app";
 import format from "@/i18n/es/format";

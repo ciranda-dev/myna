@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useNav } from "@/lib/route";
 import { Button } from "@/ui/Button";
 import { LockLine, Skeleton, SkeletonRows, skelWidth } from "@/ui/Bits";

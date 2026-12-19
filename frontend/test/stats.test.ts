@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 process.env.TZ = "America/New_York";
 
 import { test } from "node:test";

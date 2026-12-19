@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useSyncExternalStore } from "react";
 import { Events } from "@wailsio/runtime";
 import * as PrivacyService from "@bindings/privacyservice";

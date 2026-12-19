@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+
 import { useMemo } from "react";
 import type { TagStats, VideoStats } from "@bindings/models";
 import { zoneLine } from "@/lib/format";
