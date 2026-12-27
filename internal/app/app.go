@@ -229,6 +229,12 @@ func (s *AppService) shouldQuit() bool {
 	return false
 }
 
+func (s *AppService) leaving() bool {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	return s.closing
+}
+
 func (s *AppService) finished() bool {
 	s.mu.Lock()
 	defer s.mu.Unlock()

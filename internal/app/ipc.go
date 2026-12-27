@@ -39,6 +39,7 @@ var (
 	errIPCVersion    = codeErr("version_mismatch", "this myna command and the running Myna are different versions. Use the myna inside the app, or update both.")
 	errDisconnected  = codeErr("disconnected", "the connection to Myna closed: its window opened and took over, or it quit. Run the command again.")
 	errNotRunning    = errors.New("myna: Myna is not running")
+	errShown         = errors.New("myna: another window of Myna is open")
 )
 
 func writeFrame(w io.Writer, v any) error {
@@ -142,8 +143,8 @@ type ipcServer struct {
 	platforms *PlatformService
 	// handover stops an engine that runs without a window when the window opens; the window has none.
 	handover func()
-	// show brings the window to the front; only the window has it.
-	show     func()
+	// show brings the window to the front, or says that it is on its way out; only the window has it.
+	show     func() bool
 	ctx      context.Context
 	cancel   context.CancelFunc
 	wg       sync.WaitGroup
@@ -169,7 +170,7 @@ func (c *ipcConn) send(r ipcReply) {
 	}
 }
 
-func serveIPC(dir, owner string, posts *PostService, platforms *PlatformService, handover, show func()) (*ipcServer, error) {
+func serveIPC(dir, owner string, posts *PostService, platforms *PlatformService, handover func(), show func() bool) (*ipcServer, error) {
 	info := ipcInfo{Network: "unix", Address: socketPath(dir), Token: rand.Text()}
 	if runtime.GOOS == "windows" {
 		info.Network, info.Address = "tcp", "127.0.0.1:0"
@@ -345,11 +346,10 @@ func (s *ipcServer) handle(ctx context.Context, c *ipcConn, req ipcRequest) {
 		v = struct{}{}
 		defer s.handover()
 	case "window.show":
-		if s.show == nil {
+		if s.show == nil || !s.show() {
 			err = codeErr("not_running", "Myna's window is not open")
 			break
 		}
-		s.show()
 		v = struct{}{}
 	default:
 		v, err = c.agent.call(ctx, req.Method, req.Params, progress)
@@ -670,8 +670,9 @@ func showRunning(dir string) bool {
 }
 
 // ownForWindow makes the window the owner of the data folder: an engine running without a window (a command or
-// myna serve) hands over first. Then the window serves the CLI and the MCP server until the returned func.
-func ownForWindow(dir string, posts *PostService, platforms *PlatformService, show func()) (func(), error) {
+// myna serve) hands over first. Then the window serves the CLI and the MCP server until the returned func. When
+// another window got there first, as with two launches at once, it shows that one and returns errShown.
+func ownForWindow(dir string, posts *PostService, platforms *PlatformService, show func() bool) (func(), error) {
 	lock, err := lockOwner(dir)
 	if errors.Is(err, filelock.ErrLocked) {
 		if c, err := dialIPC(dir, OriginCLI, "window"); err == nil {
@@ -681,6 +682,9 @@ func ownForWindow(dir string, posts *PostService, platforms *PlatformService, sh
 			c.close()
 		}
 		for range 100 {
+			if showRunning(dir) {
+				return nil, errShown
+			}
 			time.Sleep(200 * time.Millisecond)
 			if lock, err = lockOwner(dir); !errors.Is(err, filelock.ErrLocked) {
 				break

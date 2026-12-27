@@ -130,11 +130,14 @@ func Run(a Assets) {
 	devices.notify = platforms.notify
 	var app *application.App
 	var win *application.WebviewWindow
-	show := func() {
-		if win != nil {
-			win.Show()
-			win.Focus()
+	// not while Myna quits: a second launch then waits for the data folder and opens a window of its own
+	show := func() bool {
+		if win == nil || life.leaving() {
+			return false
 		}
+		win.Show()
+		win.Focus()
+		return true
 	}
 	single := &application.SingleInstanceOptions{
 		UniqueID:               "dev.ciranda.myna",
@@ -233,6 +236,9 @@ func Run(a Assets) {
 	}
 
 	release, err := ownForWindow(dir, posts, platforms, show)
+	if errors.Is(err, errShown) {
+		return
+	}
 	if err != nil {
 		log.Fatal(err)
 	}
