@@ -228,7 +228,7 @@ func TestAPanicInTheEngineIsRecorded(t *testing.T) {
 
 func TestAPanicInARequestAnswersIt(t *testing.T) {
 	h := newHarness(t)
-	srv, err := serveIPC(h.posts.dir, "test", h.posts, nil, nil)
+	srv, err := serveIPC(h.posts.dir, "test", h.posts, nil, nil, nil)
 	if err != nil {
 		t.Fatal(err)
 	}

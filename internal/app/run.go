@@ -91,6 +91,10 @@ func Run(a Assets) {
 	if err := secureData(dir); err != nil {
 		log.Fatal(err)
 	}
+	snap := thisInstall().Kind == "snap"
+	if snap && showRunning(dir) {
+		return
+	}
 	moveWindowData()
 	store := &Store{dir: filepath.Join(dir, "store")}
 	accounts := &AccountService{dir: dir, store: store}
@@ -126,6 +130,23 @@ func Run(a Assets) {
 	devices.notify = platforms.notify
 	var app *application.App
 	var win *application.WebviewWindow
+	// not while Myna quits: a second launch then waits for the data folder and opens a window of its own
+	show := func() bool {
+		if win == nil || life.leaving() {
+			return false
+		}
+		win.Show()
+		win.Focus()
+		return true
+	}
+	single := &application.SingleInstanceOptions{
+		UniqueID:               "dev.ciranda.myna",
+		OnSecondInstanceLaunch: func(application.SecondInstanceData) { show() },
+	}
+	if snap {
+		// a snap owns no name on the session bus unless the store grants it: showRunning does this there
+		single = nil
+	}
 	app = application.New(application.Options{
 		Name:        "Myna",
 		Description: "Post a video once and send it to all your social networks",
@@ -139,15 +160,7 @@ func Run(a Assets) {
 			application.NewService(privacy),
 			application.NewService(updates),
 		},
-		SingleInstance: &application.SingleInstanceOptions{
-			UniqueID: "dev.ciranda.myna",
-			OnSecondInstanceLaunch: func(application.SecondInstanceData) {
-				if win != nil {
-					win.Show()
-					win.Focus()
-				}
-			},
-		},
+		SingleInstance: single,
 		Assets: application.AssetOptions{
 			Handler:    application.AssetFileServerFS(a.Frontend),
 			Middleware: previews.middleware,
@@ -222,7 +235,10 @@ func Run(a Assets) {
 		})
 	}
 
-	release, err := ownForWindow(dir, posts, platforms)
+	release, err := ownForWindow(dir, posts, platforms, show)
+	if errors.Is(err, errShown) {
+		return
+	}
 	if err != nil {
 		log.Fatal(err)
 	}

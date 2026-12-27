@@ -3,8 +3,8 @@ title: Myna
 summary: Post a video once and send it to all your social networks
 description: |
   Myna publishes and schedules one video, or a set of pictures, on YouTube, TikTok,
-  LinkedIn, Instagram, Bluesky and X, from your computer, with your own accounts and
-  developer keys. Nothing passes through a server of ours.
+  LinkedIn, Instagram, Facebook, Bluesky and X, from your computer, with your own
+  accounts and developer keys. Nothing passes through a server of ours.
 
   Myna keeps your recovery words, logins and sync keys in the system keyring. Until
   the store connects it for you, connect it once:
@@ -43,23 +43,6 @@ apps:
       - removable-media
       # the tray icon, a StatusNotifierItem
       - unity7
-      - single-instance-client
-    slots:
-      - single-instance
-
-plugs:
-  # a second launch hands its arguments to the running Myna, which shows its window
-  single-instance-client:
-    interface: dbus
-    bus: session
-    name: dev.ciranda.myna.SingleInstance
-
-slots:
-  # Wails' single-instance lock owns this name on the session bus (UniqueID in internal/app/run.go)
-  single-instance:
-    interface: dbus
-    bus: session
-    name: dev.ciranda.myna.SingleInstance
 
 parts:
   myna:
@@ -76,7 +59,7 @@ parts:
       [ -n "$version" ] && [ "$(printf '%s\n' "$version" | wc -l)" -eq 1 ] || { echo "no single version in build/config.yml" >&2; exit 1; }
       craftctl set version="$version"
       wails="$(go list -m -f '{{.Version}}' github.com/wailsapp/wails/v3)"
-      go install github.com/wailsapp/wails/v3/cmd/wails3@"$wails"
+      go install -tags gtk3 github.com/wailsapp/wails/v3/cmd/wails3@"$wails"
       # gnome-46-2404 has WebKitGTK for GTK 3 (webkit2gtk-4.1), not webkitgtk-6.0 for GTK 4
       PATH="$(go env GOPATH)/bin:$PATH" wails3 task linux:build EXTRA_TAGS=gtk3
       install -Dm755 bin/myna "$CRAFT_PART_INSTALL/bin/myna"

@@ -216,11 +216,22 @@ func TestOneOwnerAndTheWindowTakesOver(t *testing.T) {
 	if _, err := startEngine(dir, "serve", false); !errors.Is(err, filelock.ErrLocked) {
 		t.Fatalf("a second engine: %v", err)
 	}
-	release, err := ownForWindow(dir, h.posts, h.plats)
+	if showRunning(dir) {
+		t.Fatal("an engine without a window showed one")
+	}
+	shown, leaving := 0, false
+	release, err := ownForWindow(dir, h.posts, h.plats, func() bool { shown++; return !leaving })
 	if err != nil {
 		t.Fatal(err)
 	}
 	defer release()
+	if !showRunning(dir) || shown != 1 {
+		t.Fatalf("a second launch showed the window %d times", shown)
+	}
+	leaving = true
+	if showRunning(dir) {
+		t.Fatal("a window on its way out counts as open")
+	}
 	select {
 	case <-e.stopped:
 	case <-time.After(5 * time.Second):
@@ -233,6 +244,40 @@ func TestOneOwnerAndTheWindowTakesOver(t *testing.T) {
 	defer c.close()
 	if _, err := c.call(context.Background(), "handover", nil, nil); toWire(err).Code != "invalid_state" {
 		t.Fatalf("the window handed over: %v", err)
+	}
+}
+
+// Two launches at once: the first holds the data folder, and answers only after the second has looked for it.
+func TestSecondWindowShowsTheFirst(t *testing.T) {
+	h := newHarness(t)
+	dir := h.posts.dir
+	lock, err := lockOwner(dir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer lock.Close()
+	if showRunning(dir) {
+		t.Fatal("no window answers yet")
+	}
+	second := make(chan error, 1)
+	go func() {
+		_, err := ownForWindow(dir, h.posts, h.plats, nil)
+		second <- err
+	}()
+	time.Sleep(500 * time.Millisecond)
+	shown := make(chan struct{}, 1)
+	srv, err := serveIPC(dir, "window", h.posts, h.plats, nil, func() bool { shown <- struct{}{}; return true })
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer srv.close()
+	select {
+	case err := <-second:
+		if !errors.Is(err, errShown) || len(shown) != 1 {
+			t.Fatalf("the second window: %v, shown %d times", err, len(shown))
+		}
+	case <-time.After(5 * time.Second):
+		t.Fatal("the second window still waits")
 	}
 }
 
