@@ -241,10 +241,11 @@ network-bind                the loopback listener of the logins and Kolo's UDP s
 password-manager-service    the system keyring (Secret Service): recovery words, logins, sync keys, the PIN lock's key
 removable-media             videos on drives under /media and /mnt
 unity7                      the tray icon (StatusNotifierItem)
-single-instance-client      a second launch hands over to the running Myna, which shows its window
 ```
 
-Its slot `single-instance` owns `dev.ciranda.myna.SingleInstance` on the session bus: Wails' one-window lock.
+A snap owns a name on the session bus only by a grant of the store, and an upload which asks for one waits for a
+person's review. So Wails' one-window lock is off in the snap: a second launch finds the running Myna by its own channel
+(`window.show` in `internal/app/ipc.go`), which shows its window.
 `password-manager-service` and `removable-media` are not connected by themselves. Without the first, Myna cannot
 create or restore an account, keep a login or sync with your other devices. Until the store connects it
 automatically, connect it once, and the second for videos on external drives:
@@ -257,12 +258,10 @@ sudo snap connect myna-app:removable-media
 The snap has its own `/tmp`, so `myna-app.myna` cannot read a file another program left in `/tmp`. Its data folder is
 `~/snap/myna-app/common/Myna` (`MYNA_DATA` in `snapcraft.yaml`), the same for every revision.
 
-Before the first upload to the store, two things the snap cannot do alone:
+Two things the snap cannot do alone:
 
-- The store must grant a snap declaration for the dbus plug `single-instance-client` (allow-connection and
-  allow-auto-connection to the snap's own `single-instance` slot), asked on the Snapcraft forum's store-requests. snapd
-  refuses every named dbus connection without it, so a second launch would not bring the window back. Ask for the
-  auto-connection of `password-manager-service` and the alias `myna` in the same request.
+- Ask for the auto-connection of `password-manager-service` and the alias `myna` on the Snapcraft forum's
+  store-requests.
 - Wails 3.1.0 serves the tray menu at `/StatusNotifierMenu`, a path the `unity7` rules do not allow
   (`/StatusNotifierItem/menu` is), so the tray icon shows but its menu does not open in the snap.
 

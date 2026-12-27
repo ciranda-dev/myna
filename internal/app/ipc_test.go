@@ -216,11 +216,18 @@ func TestOneOwnerAndTheWindowTakesOver(t *testing.T) {
 	if _, err := startEngine(dir, "serve", false); !errors.Is(err, filelock.ErrLocked) {
 		t.Fatalf("a second engine: %v", err)
 	}
-	release, err := ownForWindow(dir, h.posts, h.plats)
+	if showRunning(dir) {
+		t.Fatal("an engine without a window showed one")
+	}
+	shown := 0
+	release, err := ownForWindow(dir, h.posts, h.plats, func() { shown++ })
 	if err != nil {
 		t.Fatal(err)
 	}
 	defer release()
+	if !showRunning(dir) || shown != 1 {
+		t.Fatalf("a second launch showed the window %d times", shown)
+	}
 	select {
 	case <-e.stopped:
 	case <-time.After(5 * time.Second):

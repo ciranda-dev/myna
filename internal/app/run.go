@@ -91,6 +91,10 @@ func Run(a Assets) {
 	if err := secureData(dir); err != nil {
 		log.Fatal(err)
 	}
+	snap := thisInstall().Kind == "snap"
+	if snap && showRunning(dir) {
+		return
+	}
 	moveWindowData()
 	store := &Store{dir: filepath.Join(dir, "store")}
 	accounts := &AccountService{dir: dir, store: store}
@@ -126,6 +130,20 @@ func Run(a Assets) {
 	devices.notify = platforms.notify
 	var app *application.App
 	var win *application.WebviewWindow
+	show := func() {
+		if win != nil {
+			win.Show()
+			win.Focus()
+		}
+	}
+	single := &application.SingleInstanceOptions{
+		UniqueID:               "dev.ciranda.myna",
+		OnSecondInstanceLaunch: func(application.SecondInstanceData) { show() },
+	}
+	if snap {
+		// a snap owns no name on the session bus unless the store grants it: showRunning does this there
+		single = nil
+	}
 	app = application.New(application.Options{
 		Name:        "Myna",
 		Description: "Post a video once and send it to all your social networks",
@@ -139,15 +157,7 @@ func Run(a Assets) {
 			application.NewService(privacy),
 			application.NewService(updates),
 		},
-		SingleInstance: &application.SingleInstanceOptions{
-			UniqueID: "dev.ciranda.myna",
-			OnSecondInstanceLaunch: func(application.SecondInstanceData) {
-				if win != nil {
-					win.Show()
-					win.Focus()
-				}
-			},
-		},
+		SingleInstance: single,
 		Assets: application.AssetOptions{
 			Handler:    application.AssetFileServerFS(a.Frontend),
 			Middleware: previews.middleware,
@@ -222,7 +232,7 @@ func Run(a Assets) {
 		})
 	}
 
-	release, err := ownForWindow(dir, posts, platforms)
+	release, err := ownForWindow(dir, posts, platforms, show)
 	if err != nil {
 		log.Fatal(err)
 	}

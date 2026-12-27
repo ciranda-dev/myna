@@ -14,7 +14,7 @@ func TestWindowListsAndRevokesAgents(t *testing.T) {
 	if _, err := h.posts.Agents(); err != nil {
 		t.Fatal(err)
 	}
-	srv, err := serveIPC(h.posts.dir, "window", h.posts, h.plats, nil)
+	srv, err := serveIPC(h.posts.dir, "window", h.posts, h.plats, nil, nil)
 	if err != nil {
 		t.Fatal(err)
 	}

@@ -142,6 +142,8 @@ type ipcServer struct {
 	platforms *PlatformService
 	// handover stops an engine that runs without a window when the window opens; the window has none.
 	handover func()
+	// show brings the window to the front; only the window has it.
+	show     func()
 	ctx      context.Context
 	cancel   context.CancelFunc
 	wg       sync.WaitGroup
@@ -167,7 +169,7 @@ func (c *ipcConn) send(r ipcReply) {
 	}
 }
 
-func serveIPC(dir, owner string, posts *PostService, platforms *PlatformService, handover func()) (*ipcServer, error) {
+func serveIPC(dir, owner string, posts *PostService, platforms *PlatformService, handover, show func()) (*ipcServer, error) {
 	info := ipcInfo{Network: "unix", Address: socketPath(dir), Token: rand.Text()}
 	if runtime.GOOS == "windows" {
 		info.Network, info.Address = "tcp", "127.0.0.1:0"
@@ -192,7 +194,7 @@ func serveIPC(dir, owner string, posts *PostService, platforms *PlatformService,
 	}
 	ctx, cancel := context.WithCancel(context.Background())
 	s := &ipcServer{ln: ln, token: info.Token, owner: owner, dir: dir, posts: posts, platforms: platforms,
-		handover: handover, ctx: ctx, cancel: cancel, conns: map[*ipcConn]struct{}{}}
+		handover: handover, show: show, ctx: ctx, cancel: cancel, conns: map[*ipcConn]struct{}{}}
 	s.wg.Go(s.accept)
 	return s, nil
 }
@@ -342,6 +344,13 @@ func (s *ipcServer) handle(ctx context.Context, c *ipcConn, req ipcRequest) {
 		}
 		v = struct{}{}
 		defer s.handover()
+	case "window.show":
+		if s.show == nil {
+			err = codeErr("not_running", "Myna's window is not open")
+			break
+		}
+		s.show()
+		v = struct{}{}
 	default:
 		v, err = c.agent.call(ctx, req.Method, req.Params, progress)
 	}
@@ -597,7 +606,7 @@ func startEngine(dir, owner string, watchAccounts bool) (*engine, error) {
 	}
 	posts.ServiceStartup(ctx, application.ServiceOptions{})
 	e := &engine{posts: posts, devices: devices, lock: lock, cancel: cancel, stopped: make(chan struct{})}
-	e.server, err = serveIPC(dir, owner, posts, platforms, func() { go e.stop() })
+	e.server, err = serveIPC(dir, owner, posts, platforms, func() { go e.stop() }, nil)
 	if err != nil {
 		posts.ServiceShutdown()
 		devices.close()
@@ -647,9 +656,22 @@ func connect(dir, origin, name string, watchAccounts bool) (*ipcClient, *engine,
 	}
 }
 
+// showRunning brings the window of a Myna which is already open to the front, and says whether there was one.
+func showRunning(dir string) bool {
+	c, err := dialIPC(dir, OriginCLI, "window")
+	if err != nil {
+		return false
+	}
+	defer c.close()
+	ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
+	defer cancel()
+	_, err = c.call(ctx, "window.show", nil, nil)
+	return err == nil
+}
+
 // ownForWindow makes the window the owner of the data folder: an engine running without a window (a command or
 // myna serve) hands over first. Then the window serves the CLI and the MCP server until the returned func.
-func ownForWindow(dir string, posts *PostService, platforms *PlatformService) (func(), error) {
+func ownForWindow(dir string, posts *PostService, platforms *PlatformService, show func()) (func(), error) {
 	lock, err := lockOwner(dir)
 	if errors.Is(err, filelock.ErrLocked) {
 		if c, err := dialIPC(dir, OriginCLI, "window"); err == nil {
@@ -668,7 +690,7 @@ func ownForWindow(dir string, posts *PostService, platforms *PlatformService) (f
 	if err != nil {
 		return nil, err
 	}
-	srv, err := serveIPC(dir, "window", posts, platforms, nil)
+	srv, err := serveIPC(dir, "window", posts, platforms, nil, show)
 	if err != nil {
 		lock.Close()
 		return nil, err
